@@ -1,5 +1,4 @@
 # GeoSmartAttend__ML_Based_Multi_Modal_Smart_Attendance_System_Using_Face_and_Location_Verification
-# GeoSmartAttend – ML-Based Smart Attendance System
 
 **An intelligent attendance management system integrating Facial Recognition and GPS-Based Location Verification to prevent proxy attendance.**
 
